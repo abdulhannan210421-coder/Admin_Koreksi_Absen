@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mengarahkan ke Server...</title>
+    
+    <!-- Redirect otomatis via HTML Meta Refresh -->
+    <meta http-equiv="refresh" content="0;url=https://adminttq.site.je/">
+    
+    <script>
+        // Redirect via JS: replace() digunakan agar tidak menyimpan history balik di WebView APK
+        window.location.replace("https://adminttq.site.je/" + window.location.search + window.location.hash);
+    </script>
+    <style>
+        body {
+            font-family: system-ui, -apple-system, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #f8fafc;
+            color: #334155;
+            text-align: center;
+        }
+        a { color: #0284c7; text-decoration: none; font-weight: bold; }
+    </style>
+</head>
+<body>
+    <div>
+        <p>Mengalihkan ke aplikasi...</p>
+        <p>Jika tidak teralihkan otomatis, <a href="https://adminttq.site.je/">klik di sini</a>.</p>
+    </div>
+</body>
+</html>
